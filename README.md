@@ -1,6 +1,14 @@
 # ElasticBeanStack-Nodejs
 Demo projects for AWS ElasticBeanStack-Nodejs
 
+
+**STEP 1 — GIT Commands (Locally)**
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git push -u origin main
+
 **STEP 1 — Install Node Modules (Locally)**
 
 Open terminal inside project folder:
